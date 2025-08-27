@@ -1,0 +1,8 @@
+# Ignore build outputs
+/target/
+*.class
+*.jar
+
+# Ignore IDE files
+/.idea/
+/*.iml
