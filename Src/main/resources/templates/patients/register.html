@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register Patient</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+    <h2>🧑 Register New Patient</h2>
+    <form th:action="@{/patients/register}" method="post">
+        <label>Name:</label>
+        <input type="text" name="name" required><br><br>
+        <label>Age:</label>
+        <input type="number" name="age" required><br><br>
+        <label>Gender:</label>
+        <select name="gender" required>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select><br><br>
+        <button type="submit">Register</button>
+    </form>
+    <br>
+    <a th:href="@{/}">🏠 Home</a>
+</body>
+</html>

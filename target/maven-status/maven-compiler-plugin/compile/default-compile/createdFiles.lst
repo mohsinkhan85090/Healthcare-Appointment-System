@@ -1,0 +1,12 @@
+com\example\hms\model\Patient.class
+com\example\hms\service\BookingService.class
+com\example\hms\repository\DoctorRepository.class
+com\example\hms\repository\PatientRepository.class
+com\example\hms\controller\AppointmentController.class
+com\example\hms\controller\PatientController.class
+com\example\hms\model\Appointment.class
+com\example\hms\repository\AppointmentRepository.class
+com\example\hms\controller\HomeController.class
+com\example\hms\controller\AdminDoctorController.class
+com\example\hms\model\Doctor.class
+com\example\hms\HmsApplication.class

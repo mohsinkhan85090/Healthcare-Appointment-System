@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Appointments</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+    <h2>📋 All Appointments</h2>
+    <a th:href="@{/}">🏠 Home</a>
+    <<table border="1" cellpadding="8">
+    <tr>
+        <th>ID</th>
+        <th>Patient</th>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Action</th>
+    </tr>
+    <tr th:each="app : ${appointments}">
+        <td th:text="${app.id}"></td>
+        <td th:text="${app.patient.name}"></td>
+        <td th:text="${app.doctor.name}"></td>
+        <td th:text="${app.date}"></td>
+        <td>
+            <a th:href="@{'/appointments/delete/' + ${app.id}}" onclick="return confirm('Cancel this appointment?')">🗑 Delete</a>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
